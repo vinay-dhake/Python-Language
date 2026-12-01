@@ -1,0 +1,5 @@
+a=input("Enter first number:")
+b=input("Enter secnd number:")
+c=int(a)+int(b)
+print("Nos are",a,b)
+print("Their sum is",c)
