@@ -1,0 +1,1 @@
+print("Their sum is",int(input("Enter first number:"))+int(input("Enter secnd number:")))
